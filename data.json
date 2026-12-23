@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-23T09:15:05.058Z",
+  "generatedAt": "2026-12-23T04:50:46.371Z",
   "vendor": "FinB",
-  "records": 41816,
+  "records": 48831,
   "unmapped": [],
   "rows": [
     {
@@ -80,9 +80,18 @@
       "client": "Airpay",
       "bureau": "EXPERIAN",
       "month": "2026-11",
-      "total": 1312,
+      "total": 1361,
       "successful": 421,
-      "failed": 891,
+      "failed": 940,
+      "pending": 0
+    },
+    {
+      "client": "Airpay",
+      "bureau": "EXPERIAN",
+      "month": "2026-12",
+      "total": 2376,
+      "successful": 0,
+      "failed": 2376,
       "pending": 0
     },
     {
@@ -143,8 +152,17 @@
       "client": "Fynro",
       "bureau": "CRIF",
       "month": "2026-11",
-      "total": 100,
-      "successful": 100,
+      "total": 107,
+      "successful": 107,
+      "failed": 0,
+      "pending": 0
+    },
+    {
+      "client": "Fynro",
+      "bureau": "CRIF",
+      "month": "2026-12",
+      "total": 89,
+      "successful": 89,
       "failed": 0,
       "pending": 0
     },
@@ -191,6 +209,15 @@
       "total": 15,
       "successful": 13,
       "failed": 2,
+      "pending": 0
+    },
+    {
+      "client": "JC Wealth",
+      "bureau": "CRIF",
+      "month": "2026-12",
+      "total": 14,
+      "successful": 14,
+      "failed": 0,
       "pending": 0
     },
     {
@@ -242,9 +269,18 @@
       "client": "Roi Net Securities",
       "bureau": "CRIF",
       "month": "2026-11",
-      "total": 1656,
-      "successful": 1534,
-      "failed": 122,
+      "total": 2049,
+      "successful": 1885,
+      "failed": 164,
+      "pending": 0
+    },
+    {
+      "client": "Roi Net Securities",
+      "bureau": "CRIF",
+      "month": "2026-12",
+      "total": 1303,
+      "successful": 1264,
+      "failed": 39,
       "pending": 0
     },
     {
@@ -377,9 +413,18 @@
       "client": "Twigg",
       "bureau": "EXPERIAN",
       "month": "2026-11",
-      "total": 400,
+      "total": 461,
       "successful": 135,
-      "failed": 265,
+      "failed": 326,
+      "pending": 0
+    },
+    {
+      "client": "Twigg",
+      "bureau": "EXPERIAN",
+      "month": "2026-12",
+      "total": 342,
+      "successful": 0,
+      "failed": 342,
       "pending": 0
     },
     {
@@ -449,9 +494,18 @@
       "client": "Uncle Handa",
       "bureau": "CRIF",
       "month": "2026-11",
-      "total": 2387,
-      "successful": 749,
-      "failed": 1638,
+      "total": 2707,
+      "successful": 812,
+      "failed": 1895,
+      "pending": 0
+    },
+    {
+      "client": "Uncle Handa",
+      "bureau": "CRIF",
+      "month": "2026-12",
+      "total": 2061,
+      "successful": 1170,
+      "failed": 891,
       "pending": 0
     },
     {
